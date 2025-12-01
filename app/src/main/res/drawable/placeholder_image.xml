@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="100dp"
+    android:height="100dp"
+    android:viewportWidth="100"
+    android:viewportHeight="100">
+
+    <!-- Background -->
+    <path
+        android:fillColor="#E0E0E0"
+        android:pathData="M0,0h100v100h-100z" />
+
+    <!-- Game Controller -->
+    <group
+        android:translateX="20"
+        android:translateY="20">
+        <!-- Controller body -->
+        <path
+            android:fillColor="#9E9E9E"
+            android:pathData="M0,20 A20,20 0 0,1 20,0 L40,0 A20,20 0 0,1 60,20 L60,40 A20,20 0 0,1 40,60 L20,60 A20,20 0 0,1 0,40 Z" />
+
+        <!-- D-Pad -->
+        <path
+            android:fillColor="#616161"
+            android:pathData="M25,15h10v10h-10z" />
+        <path
+            android:fillColor="#616161"
+            android:pathData="M35,5h10v10h-10z" />
+        <path
+            android:fillColor="#616161"
+            android:pathData="M35,25h10v10h-10z" />
+        <path
+            android:fillColor="#616161"
+            android:pathData="M15,25h10v10h-10z" />
+
+        <!-- Buttons (circles as paths) -->
+        <path
+            android:fillColor="#F44336"
+            android:pathData="M45,15 A5,5 0 1,1 45.1,15z" />
+        <path
+            android:fillColor="#4CAF50"
+            android:pathData="M55,25 A5,5 0 1,1 55.1,25z" />
+    </group>
+
+    <!-- "No Image" text -->
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M20,75h60v5h-60z" />
+    <path
+        android:fillColor="#9E9E9E"
+        android:pathData="M30,85h40v3h-40z" />
+
+</vector>
